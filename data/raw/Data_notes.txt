@@ -1,0 +1,16 @@
+Dataset: Victorian median house by suburb time series
+File: vic_median_house_by_suburb_timeseries.xls
+Type: Excel (.xls)
+Sheet: Sheet1
+
+What it contains:
+- Suburb/locality names
+- Quarterly median house prices (wide format)
+- Sales counts
+- Percentage change columns
+
+Issues noticed:
+- Multi-row headers (first 2-3 rows are not clean data headers)
+- Unnamed columns due to merged/stacked header cells
+- Quarter labels repeat (e.g., Apr-Jun + Apr-Jun.1) and need year reconstruction
+- Some cells include symbols like "^" in adjacent columns
